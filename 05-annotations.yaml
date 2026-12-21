@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: annotations-demo  
+  labels:
+    project: roboshop
+    component: frontend 
+    tier: frontend 
+    team: roboshop
+  annotations: 
+    imageregistry: "https://hub.docker.com/"
+    owner: "platform-team@example.com"
+    git-commit: "a1b2c3d4"
+    nginx.ingress.kubernetes.io/rewrite-target: "/"
+
+spec:
+  containers:
+  - name: nginx
+    image: nginx:1.26 
+    ports:
+    - containerPort: 80
