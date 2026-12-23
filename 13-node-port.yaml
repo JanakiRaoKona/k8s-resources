@@ -10,7 +10,7 @@ spec:
     version: v1
   ports:
     - protocol: TCP
-      port: 80 # service port 
+      port: 80 # k8s Service service port 
       targetPort: 80 # container port 
       nodePort: 30007
 ---
